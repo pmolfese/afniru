@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Development of `afniru` has moved to [AFNI Labs](https://github.com/pmolfese/afni-labs).**
+>
+> See the [current source and build instructions](https://github.com/pmolfese/afni-labs/tree/main/apps/afniru) and [report bugs or request features](https://github.com/pmolfese/afni-labs/issues) there. This repository preserves the standalone project's history.
+>
+> To try the viewer from the AFNI Labs workspace root, run `cargo run -p afniru -- --demo`.
+
 # afniru
 
 A native, cross-platform Rust rebuild of the AFNI volume viewer: 2D MRI slices
